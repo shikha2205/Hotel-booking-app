@@ -13,7 +13,7 @@ const sendMail = async ({ to, subject, text, html }) => {
     });
 
     const mailOptions = {
-      from: '"Booking Service" <94f19a001@smtp-brevo.com>', // use same login as sender
+      from: '"Booking Service" <sirfupendra@gmail.com>', // use same login as sender
       to,
       subject,
       text,
